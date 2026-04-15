@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flawstan Dev(Studios) - Portfolio and Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            background: #ffffff;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #4f46e5;
+            padding-bottom: 20px;
+        }
+        
+        .name {
+            font-size: 32px;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 8px;
+        }
+        
+        .title {
+            font-size: 18px;
+            color: #6b7280;
+            margin-bottom: 16px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            color: #4b5563;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #4f46e5;
+            margin-bottom: 16px;
+            border-left: 4px solid #4f46e5;
+            padding-left: 12px;
+        }
+        
+        .project-item, .education-item, .skill-item {
+            margin-bottom: 20px;
+            padding-left: 16px;
+            border-left: 2px solid #e5e7eb;
+        }
+        
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 8px;
+        }
+        
+        .project-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1f2937;
+        }
+        
+        .project-date {
+            font-size: 14px;
+            color: #6b7280;
+            white-space: nowrap;
+        }
+        
+        .project-tech {
+            font-size: 14px;
+            color: #4f46e5;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .project-description {
+            font-size: 14px;
+            color: #4b5563;
+            line-height: 1.5;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 12px;
+        }
+        
+        .skill-category {
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        
+        .skill-tag {
+            background: #f3f4f6;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            color: #4b5563;
+        }
+        
+        .about-text {
+            font-size: 14px;
+            color: #4b5563;
+            line-height: 1.6;
+            text-align: justify;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        
+        .status-active {
+            background: #dcfce7;
+            color: #15803d;
+        }
+        
+        .status-ongoing {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        
+        .status-building {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        
+        @media print {
+            body {
+                padding: 20px;
+                font-size: 12px;
+            }
+            
+            .name {
+                font-size: 28px;
+            }
+            
+            .title {
+                font-size: 16px;
+            }
+            
+            .section-title {
+                font-size: 18px;
+            }
+            
+            .project-title {
+                font-size: 14px;
+            }
+            
+            .project-date {
+                font-size: 12px;
+            }
+            
+            .project-tech {
+                font-size: 12px;
+            }
+            
+            .project-description {
+                font-size: 12px;
+            }
+            
+            .about-text {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1 class="name">Flawstan Dev(Studios)</h1>
+        <p class="title">Software Developer & Product Designer</p>
+        <div class="contact-info">
+            <div class="contact-item">
+                <span>flawstanacc@gmail.com</span>
+            </div>
+            <div class="contact-item">
+                <span>+254 725082419</span>
+            </div>
+            <div class="contact-item">
+                <span>https://github.com/Krusty300</span>
+            </div>
+            <div class="contact-item">
+                <span>https://www.linkedin.com/in/eric-mosee-996829289</span>
+            </div>
+        </div>
+    </div>
+
+    <section class="section">
+        <h2 class="section-title">About</h2>
+        <p class="about-text">
+            Full-stack developer passionate about building end-to-end digital experiences that are fast, scalable, and user-focused. With strong expertise in both front-end and back-end technologies, I enjoy transforming ideas into fully functional web applications that feel seamless and intuitive. Whether crafting responsive interfaces or developing robust frontend and backend full-stack systems, I aim to deliver solutions that are both reliable and impactful.
+        </p>
+    </section>
+    
+    <section class="section">
+        <h2 class="section-title">Featured Ongoing Projects</h2>
+        
+        <div class="project-item">
+            <div class="project-header">
+                <div>
+                    <h3 class="project-title">FileDrop</h3>
+                    <div class="project-tech">Python, FastAPI, HTML</div>
+                </div>
+                <div class="project-date">
+                    <span class="status-badge status-active">Active</span>
+                    2025
+                </div>
+            </div>
+            <p class="project-description">
+                A modern, secure temporary file sharing web application built with FastAPI, inspired by Firefox Send and WeTransfer. Features secure file uploads, temporary storage with expiration, and user-friendly interface for seamless file sharing experience.
+            </p>
+        </div>
+
+        <div class="project-item">
+            <div class="project-header">
+                <div>
+                    <h3 class="project-title">Mint Financial Web App</h3>
+                    <div class="project-tech">React, TypeScript, Tailwind CSS</div>
+                </div>
+                <div class="project-date">
+                    <span class="status-badge status-active">Active</span>
+                    2025
+                </div>
+            </div>
+            <p class="project-description">
+                A comprehensive, modern invoice management system built with React, TypeScript, and Tailwind CSS. Features real-time updates, mobile-responsive design, and advanced financial management capabilities including invoice generation, client management, and financial reporting.
+            </p>
+        </div>
+
+        <div class="project-item">
+            <div class="project-header">
+                <div>
+                    <h3 class="project-title">Blog Application</h3>
+                    <div class="project-tech">Python (Django), HTML, Bootstrap 5</div>
+                </div>
+                <div class="project-date">
+                    <span class="status-badge status-active">Active</span>
+                    2025
+                </div>
+            </div>
+            <p class="project-description">
+                A clean, focused Django blog application for content creation and management. Features include user authentication (login, registration, profile management), full CRUD operations for blog posts, comment system with moderation, author profiles, and mobile-friendly Bootstrap 5 interface.
+            </p>
+        </div>
+
+        <div class="project-item">
+            <div class="project-header">
+                <div>
+                    <h3 class="project-title">E-commerce Platform</h3>
+                    <div class="project-tech">Python (Django), HTML</div>
+                </div>
+                <div class="project-date">
+                    <span class="status-badge status-building">Building</span>
+                    2025
+                </div>
+            </div>
+            <p class="project-description">
+                A comprehensive, feature-rich e-commerce platform built with Django, supporting multi-vendor marketplace functionality, inventory management, and enterprise-grade features. Currently in development with focus on scalability and advanced e-commerce capabilities.
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Education & Learning</h2>
+        
+        <div class="education-item">
+            <div class="project-header">
+                <div>
+                    <h3 class="project-title">Certificate in Computer Science</h3>
+                    <div class="project-tech">FreeCodeCamp</div>
+                </div>
+                <div class="project-date">
+                    <span class="status-badge status-ongoing">Ongoing</span>
+                    April 2025 - Present
+                </div>
+            </div>
+            <p class="project-description">
+                Rigorous educational program emphasizing hands-on learning through labs and projects, fostering enhanced problem-solving capabilities and practical skills development in computer science fundamentals.
+            </p>
+        </div>
+
+        <div class="education-item">
+            <div class="project-header">
+                <div>
+                    <h3 class="project-title">Self-Directed Learning & DIY Projects</h3>
+                    <div class="project-tech">YouTube Tutorials & Practical Implementation</div>
+                </div>
+                <div class="project-date">
+                    <span class="status-badge status-ongoing">Ongoing</span>
+                    January 2025 - Present
+                </div>
+            </div>
+            <p class="project-description">
+                Actively learning through YouTube tutorials and building DIY projects to enhance practical skills in web development, programming, and technology. This hands-on approach complements formal education with real-world application and continuous skill development.
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div>
+                <div class="skill-category">Frontend</div>
+                <div class="skill-list">
+                    <span class="skill-tag">React.js</span>
+                    <span class="skill-tag">Next.js</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">Tailwind CSS</span>
+                    <span class="skill-tag">JavaScript</span>
+                </div>
+            </div>
+            
+            <div>
+                <div class="skill-category">Backend</div>
+                <div class="skill-list">
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">FastAPI</span>
+                    <span class="skill-tag">Django</span>
+                </div>
+            </div>
+            
+            <div>
+                <div class="skill-category">Database</div>
+                <div class="skill-list">
+                    <span class="skill-tag">PostgreSQL</span>
+                    <span class="skill-tag">MySQL</span>
+                    <span class="skill-tag">SQLite</span>
+                </div>
+            </div>
+            
+            <div>
+                <div class="skill-category">Tools & Other</div>
+                <div class="skill-list">
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">VS Code</span>
+                    <span class="skill-tag">Responsive Design</span>
+                    <span class="skill-tag">UI/UX Design</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Professional Summary</h2>
+        <p class="about-text">
+            As a motivated and detail-oriented software developer, I bring a strong foundation in both frontend and backend technologies, combined with a keen eye for design and user experience. My projects demonstrate practical experience in building full-stack applications, implementing modern web technologies, and delivering user-centric solutions. I am committed to continuous learning and staying current with industry best practices and emerging technologies.
+        </p>
+    </section>
+</body>
+</html>
